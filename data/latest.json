@@ -1,7 +1,7 @@
 {
- "version": "2026-12-03-2144",
+ "version": "2026-12-04-1112",
  "model_version": "mhs-core-1.0",
- "updated_at": "2026-12-03T21:44:28+00:00",
+ "updated_at": "2026-12-04T11:12:50+00:00",
  "data_date": "2026-12-03",
  "symbol": "^GSPC",
  "price_latest": {
@@ -21,13 +21,13 @@
  },
  "sentiment_latest": {
   "vix": {
-   "value": 18.459999084472656,
-   "date": "2026-12-03",
+   "value": 20.5,
+   "date": "2026-12-04",
    "is_manual": false
   },
   "nk_vi": {
-   "value": 31.25,
-   "date": "2026-12-02",
+   "value": 26.979999542236328,
+   "date": "2026-12-04",
    "is_manual": false
   },
   "put_call": null,
@@ -52,7 +52,7 @@
     "source_link": "https://cdn.finra.org/equity/regsho/daily/"
    },
    {
-    "item": "supply_us:2026-12-03",
+    "item": "supply_us:2026-12-04",
     "message": "HTTP 403",
     "source_link": "https://cdn.finra.org/equity/regsho/daily/"
    },
