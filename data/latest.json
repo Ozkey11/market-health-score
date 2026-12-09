@@ -1,12 +1,12 @@
 {
- "version": "2026-12-08-0751",
+ "version": "2026-12-09-0702",
  "model_version": "mhs-core-1.0",
- "updated_at": "2026-12-08T07:51:01+00:00",
- "data_date": "2026-12-07",
+ "updated_at": "2026-12-09T07:02:08+00:00",
+ "data_date": "2026-12-08",
  "symbol": "^GSPC",
  "price_latest": {
-  "close": 7222.5400390625,
-  "change_pct": -1.02
+  "close": 7257.080078125,
+  "change_pct": 0.48
  },
  "fundamental_latest": {
   "per_ttm": null,
@@ -17,17 +17,17 @@
   "us10y": 5.01,
   "us2y": 4.79,
   "yield_curve_10y2y": 0.22,
-  "hy_spread": 3.55
+  "hy_spread": 3.63
  },
  "sentiment_latest": {
   "vix": {
-   "value": 23.260000228881836,
-   "date": "2026-12-07",
+   "value": 21.829999923706055,
+   "date": "2026-12-08",
    "is_manual": false
   },
   "nk_vi": {
-   "value": 34.9900016784668,
-   "date": "2026-12-08",
+   "value": 35.27000045776367,
+   "date": "2026-12-09",
    "is_manual": false
   },
   "put_call": null,
@@ -52,7 +52,7 @@
     "source_link": "https://cdn.finra.org/equity/regsho/daily/"
    },
    {
-    "item": "supply_us:2026-12-08",
+    "item": "supply_us:2026-12-09",
     "message": "HTTP 403",
     "source_link": "https://cdn.finra.org/equity/regsho/daily/"
    },
