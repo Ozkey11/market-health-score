@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-09T07:01:50.026702+00:00",
+  "updated_at": "2026-12-10T10:42:24.043644+00:00",
   "indicators": {
     "hy_spread": {
-      "value": 3.63,
-      "date": "2026-12-07",
+      "value": 3.6,
+      "date": "2026-12-08",
       "source": "FRED BAMLH0A0HYM2"
     },
     "yield_curve": {
-      "value": 0.18,
-      "date": "2026-12-08",
+      "value": 0.14,
+      "date": "2026-12-09",
       "source": "FRED T10Y2Y"
     },
     "shiller_pe": {
@@ -22,27 +22,27 @@
       "stale": true
     },
     "move": {
-      "value": 93.51,
-      "z": 1.094,
+      "value": 88.74,
+      "z": 0.751,
       "source": "Yahoo ^MOVE"
     },
     "wti": {
-      "value": 81.98,
-      "z": -0.101,
+      "value": 82.39,
+      "z": -0.08,
       "source": "Yahoo CL=F"
     },
     "copper": {
-      "value": 5.5975,
-      "z": -1.262,
+      "value": 5.629,
+      "z": -1.195,
       "source": "Yahoo HG=F"
     },
     "dxy": {
-      "value": 104.849,
-      "z": 2.637,
+      "value": 104.788,
+      "z": 2.562,
       "source": "Yahoo DX-Y.NYB"
     },
     "pcr": {
-      "value": 0.92,
+      "value": 0.99,
       "series": "total",
       "source": "CBOE Daily Stats (total)"
     }
