@@ -1,300 +1,300 @@
 {
- "updated_at": "2026-12-23T02:49:29+00:00",
- "run_id": "52d38cc3a285",
+ "updated_at": "2026-12-24T02:53:49+00:00",
+ "run_id": "2ef184d6bcd4",
  "items": [
   {
    "item": "prices:^GSPC",
    "status": "ok",
-   "message": "751行取得",
+   "message": "752行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:06+00:00"
+   "occurred_at": "2026-12-24T02:53:27+00:00"
   },
   {
    "item": "prices:SPY",
    "status": "ok",
-   "message": "751行取得",
+   "message": "752行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:07+00:00"
+   "occurred_at": "2026-12-24T02:53:27+00:00"
   },
   {
    "item": "prices:QQQ",
    "status": "ok",
-   "message": "751行取得",
+   "message": "752行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:07+00:00"
+   "occurred_at": "2026-12-24T02:53:28+00:00"
   },
   {
    "item": "prices:IWM",
    "status": "ok",
-   "message": "751行取得",
+   "message": "752行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:07+00:00"
+   "occurred_at": "2026-12-24T02:53:28+00:00"
   },
   {
    "item": "prices:SOXL",
    "status": "ok",
-   "message": "751行取得",
+   "message": "752行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:08+00:00"
+   "occurred_at": "2026-12-24T02:53:28+00:00"
   },
   {
    "item": "prices:^N225",
    "status": "ok",
-   "message": "729行取得",
+   "message": "731行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:08+00:00"
+   "occurred_at": "2026-12-24T02:53:28+00:00"
   },
   {
    "item": "prices:1306.T",
    "status": "ok",
-   "message": "728行取得",
+   "message": "730行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:08+00:00"
+   "occurred_at": "2026-12-24T02:53:29+00:00"
   },
   {
    "item": "prices:^VIX",
    "status": "ok",
    "message": "755行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:08+00:00"
+   "occurred_at": "2026-12-24T02:53:29+00:00"
   },
   {
    "item": "macro:DGS10",
    "status": "ok",
-   "message": "992行取得",
+   "message": "993行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:09+00:00"
+   "occurred_at": "2026-12-24T02:53:29+00:00"
   },
   {
    "item": "macro:DGS2",
    "status": "ok",
-   "message": "992行取得",
+   "message": "993行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:09+00:00"
+   "occurred_at": "2026-12-24T02:53:29+00:00"
   },
   {
    "item": "macro:BAMLH0A0HYM2",
    "status": "ok",
-   "message": "784行取得",
+   "message": "785行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:10+00:00"
+   "occurred_at": "2026-12-24T02:53:29+00:00"
   },
   {
    "item": "macro:FEDFUNDS",
    "status": "ok",
    "message": "47行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:10+00:00"
+   "occurred_at": "2026-12-24T02:53:29+00:00"
   },
   {
    "item": "macro:CPIAUCSL",
    "status": "ok",
    "message": "46行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:11+00:00"
+   "occurred_at": "2026-12-24T02:53:30+00:00"
   },
   {
    "item": "macro:UNRATE",
    "status": "ok",
    "message": "46行取得",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:11+00:00"
+   "occurred_at": "2026-12-24T02:53:30+00:00"
   },
   {
    "item": "sentiment:vix",
    "status": "ok",
-   "message": "VIX=17.35 (2026-12-22)",
+   "message": "VIX=15.68 (2026-12-23)",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:11+00:00"
+   "occurred_at": "2026-12-24T02:53:30+00:00"
   },
   {
    "item": "sentiment:nk_vi",
    "status": "ok",
-   "message": "日経VI=30.80 (2026-12-23)",
+   "message": "日経VI=30.48 (2026-12-24)",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:11+00:00"
+   "occurred_at": "2026-12-24T02:53:30+00:00"
   },
   {
    "item": "sentiment:fear_greed",
    "status": "failed",
    "message": "HTTPError: HTTP Error 418: Unknown Error（非公式APIのため失敗時は手動入力可）",
    "source_link": "https://edition.cnn.com/markets/fear-and-greed",
-   "occurred_at": "2026-12-23T02:49:12+00:00"
+   "occurred_at": "2026-12-24T02:53:30+00:00"
   },
   {
    "item": "sentiment:put_call",
    "status": "failed",
    "message": "CBOE CSV取得失敗（形式変更の可能性。MacroMicroで確認し手動入力可）",
    "source_link": "https://en.macromicro.me/series/1651/us-put-call-ratio-index",
-   "occurred_at": "2026-12-23T02:49:12+00:00"
-  },
-  {
-   "item": "supply_us:2026-12-08",
-   "status": "ok",
-   "message": "64銘柄",
-   "source_link": "",
-   "occurred_at": "2026-12-23T02:49:21+00:00"
+   "occurred_at": "2026-12-24T02:53:31+00:00"
   },
   {
    "item": "supply_us:2026-12-09",
    "status": "ok",
    "message": "64銘柄",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:21+00:00"
+   "occurred_at": "2026-12-24T02:53:39+00:00"
   },
   {
    "item": "supply_us:2026-12-10",
    "status": "ok",
    "message": "64銘柄",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:21+00:00"
+   "occurred_at": "2026-12-24T02:53:40+00:00"
   },
   {
    "item": "supply_us:2026-12-11",
    "status": "ok",
    "message": "64銘柄",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:21+00:00"
+   "occurred_at": "2026-12-24T02:53:41+00:00"
   },
   {
    "item": "supply_us:2026-12-14",
    "status": "ok",
    "message": "64銘柄",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:21+00:00"
+   "occurred_at": "2026-12-24T02:53:41+00:00"
   },
   {
    "item": "supply_us:2026-12-15",
    "status": "ok",
    "message": "64銘柄",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:22+00:00"
+   "occurred_at": "2026-12-24T02:53:41+00:00"
   },
   {
    "item": "supply_us:2026-12-16",
    "status": "ok",
    "message": "64銘柄",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:22+00:00"
+   "occurred_at": "2026-12-24T02:53:42+00:00"
   },
   {
    "item": "supply_us:2026-12-17",
    "status": "ok",
    "message": "64銘柄",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:22+00:00"
+   "occurred_at": "2026-12-24T02:53:42+00:00"
   },
   {
    "item": "supply_us:2026-12-18",
    "status": "ok",
    "message": "64銘柄",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:22+00:00"
+   "occurred_at": "2026-12-24T02:53:42+00:00"
   },
   {
    "item": "supply_us:2026-12-21",
    "status": "ok",
    "message": "64銘柄",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:22+00:00"
+   "occurred_at": "2026-12-24T02:53:43+00:00"
   },
   {
    "item": "supply_us:2026-12-22",
    "status": "ok",
    "message": "64銘柄",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:22+00:00"
+   "occurred_at": "2026-12-24T02:53:43+00:00"
   },
   {
    "item": "supply_us:2026-12-23",
+   "status": "ok",
+   "message": "64銘柄",
+   "source_link": "",
+   "occurred_at": "2026-12-24T02:53:44+00:00"
+  },
+  {
+   "item": "supply_us:2026-12-24",
    "status": "failed",
    "message": "HTTP 403",
    "source_link": "https://cdn.finra.org/equity/regsho/daily/",
-   "occurred_at": "2026-12-23T02:49:23+00:00"
+   "occurred_at": "2026-12-24T02:53:44+00:00"
   },
   {
    "item": "supply_jp:list",
    "status": "failed",
    "message": "一覧ページからPDFリンクを見つけられませんでした（様式変更の可能性）",
    "source_link": "https://www.jpx.co.jp/markets/statistics-equities/margin/05.html",
-   "occurred_at": "2026-12-23T02:49:24+00:00"
+   "occurred_at": "2026-12-24T02:53:45+00:00"
+  },
+  {
+   "item": "short_ratio_jp:2026-12-23",
+   "status": "ok",
+   "message": "空売り比率 44.3%",
+   "source_link": "",
+   "occurred_at": "2026-12-24T02:53:46+00:00"
   },
   {
    "item": "short_ratio_jp:2026-12-22",
    "status": "ok",
    "message": "空売り比率 42.9%",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:25+00:00"
+   "occurred_at": "2026-12-24T02:53:46+00:00"
   },
   {
    "item": "short_ratio_jp:2026-12-21",
    "status": "ok",
    "message": "空売り比率 42.3%",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:25+00:00"
+   "occurred_at": "2026-12-24T02:53:46+00:00"
   },
   {
    "item": "short_ratio_jp:2026-12-18",
    "status": "ok",
    "message": "空売り比率 40.5%",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:26+00:00"
+   "occurred_at": "2026-12-24T02:53:47+00:00"
   },
   {
    "item": "short_ratio_jp:2026-12-17",
    "status": "ok",
    "message": "空売り比率 42.5%",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:26+00:00"
+   "occurred_at": "2026-12-24T02:53:47+00:00"
   },
   {
    "item": "short_ratio_jp:2026-12-16",
    "status": "ok",
    "message": "空売り比率 43.8%",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:26+00:00"
+   "occurred_at": "2026-12-24T02:53:47+00:00"
   },
   {
    "item": "short_ratio_jp:2026-12-15",
    "status": "ok",
    "message": "空売り比率 43.9%",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:27+00:00"
+   "occurred_at": "2026-12-24T02:53:47+00:00"
   },
   {
    "item": "short_ratio_jp:2026-12-14",
    "status": "ok",
    "message": "空売り比率 44.4%",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:27+00:00"
+   "occurred_at": "2026-12-24T02:53:47+00:00"
   },
   {
    "item": "short_ratio_jp:2026-12-11",
    "status": "ok",
    "message": "空売り比率 46.4%",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:28+00:00"
+   "occurred_at": "2026-12-24T02:53:48+00:00"
   },
   {
    "item": "short_ratio_jp:2026-12-10",
    "status": "ok",
    "message": "空売り比率 43.7%",
    "source_link": "",
-   "occurred_at": "2026-12-23T02:49:28+00:00"
-  },
-  {
-   "item": "short_ratio_jp:2026-12-09",
-   "status": "ok",
-   "message": "空売り比率 44.3%",
-   "source_link": "",
-   "occurred_at": "2026-12-23T02:49:28+00:00"
+   "occurred_at": "2026-12-24T02:53:48+00:00"
   },
   {
    "item": "aaii",
    "status": "failed",
    "message": "いずれの取得先からも読み取れませんでした（https://www.aaii.com/sentimentsurvey/sent_results: 数値を読み取れず / https://www.aaii.com/sentimentsurvey: 数値を読み取れず / https://en.macromicro.me/charts/20828/us-aaii-sentimentsurvey: HTTPError）。全期間データは会員限定のため import_supply_history.py --aaii で手動取り込み可",
    "source_link": "https://www.aaii.com/sentimentsurvey/sent_results",
-   "occurred_at": "2026-12-23T02:49:29+00:00"
+   "occurred_at": "2026-12-24T02:53:49+00:00"
   }
  ]
 }
